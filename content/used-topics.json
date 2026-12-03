@@ -114,6 +114,7 @@
     "how to choose a database for your startup",
     "infrastructure as code with Terraform",
     "how to write better documentation",
-    "the state of WebSockets and real-time apps"
+    "the state of WebSockets and real-time apps",
+    "understanding OAuth 2.0 and JWT tokens"
   ]
 }
