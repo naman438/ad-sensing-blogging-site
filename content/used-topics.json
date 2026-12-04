@@ -4,7 +4,8 @@
     "AI model compression techniques",
     "AI agents that browse the web",
     "cost of running LLMs in production",
-    "on-device AI vs cloud AI models"
+    "on-device AI vs cloud AI models",
+    "how LLMs handle code generation"
   ],
   "crypto": [
     "how to store crypto safely — cold vs hot wallets",
