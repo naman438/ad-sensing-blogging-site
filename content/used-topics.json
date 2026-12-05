@@ -5,7 +5,8 @@
     "AI agents that browse the web",
     "cost of running LLMs in production",
     "on-device AI vs cloud AI models",
-    "how LLMs handle code generation"
+    "how LLMs handle code generation",
+    "AI memory — how agents remember across sessions"
   ],
   "crypto": [
     "how to store crypto safely — cold vs hot wallets",
