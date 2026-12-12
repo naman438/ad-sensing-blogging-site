@@ -130,6 +130,7 @@
     "infrastructure as code with Terraform",
     "how to write better documentation",
     "the state of WebSockets and real-time apps",
-    "understanding OAuth 2.0 and JWT tokens"
+    "understanding OAuth 2.0 and JWT tokens",
+    "zero-trust security architecture explained"
   ]
 }
