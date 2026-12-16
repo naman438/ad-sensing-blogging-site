@@ -140,6 +140,7 @@
     "how DNS works — a developer explainer",
     "how to reduce cloud costs as a startup",
     "the best developer productivity tools",
-    "progressive web apps vs native apps"
+    "progressive web apps vs native apps",
+    "how caching works — Redis and Memcached"
   ]
 }
