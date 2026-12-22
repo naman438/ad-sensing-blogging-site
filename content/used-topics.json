@@ -149,6 +149,7 @@
     "progressive web apps vs native apps",
     "how caching works — Redis and Memcached",
     "event-driven architecture explained",
-    "API design best practices in 2025"
+    "API design best practices in 2025",
+    "understanding CORS and why it exists"
   ]
 }
