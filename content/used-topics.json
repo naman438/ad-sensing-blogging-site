@@ -151,6 +151,7 @@
     "how caching works — Redis and Memcached",
     "event-driven architecture explained",
     "API design best practices in 2025",
-    "understanding CORS and why it exists"
+    "understanding CORS and why it exists",
+    "SLAs, SLOs, and SLIs explained simply"
   ]
 }
